@@ -1,7 +1,9 @@
 {
-  "name": "@yevgenyp/cipher42-mcp",
+  "name": "@iflow-mcp/yevgenypats-cipher42-mcp",
   "version": "0.0.7",
-  "bin": "build/server.js",
+  "bin": {
+    "iflow-mcp_yevgenypats-cipher42-mcp": "build/server.js"
+  },
   "scripts": {
     "build": "tsc && chmod 755 build/server.js",
     "dev": "nodemon --exec 'ts-node --transpile-only --files' src/server.ts",
